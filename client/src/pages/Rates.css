@@ -1,0 +1,32 @@
+.rates-page { max-width: 860px; display: flex; flex-direction: column; gap: 24px; }
+.page-title { font-family: var(--font-head); font-size: 26px; font-weight: 800; }
+.page-sub   { color: var(--text-muted); font-size: 13px; margin-top: 4px; }
+.rates-head { display: flex; justify-content: space-between; align-items: flex-end; }
+
+.rates-table-wrap { padding: 0; overflow-x: auto; }
+.rates-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.rates-table thead { border-bottom: 1px solid var(--border); }
+.rates-table th {
+  padding: 14px 20px; text-align: left;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--text-muted);
+}
+.rates-table td { padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.rates-table tr:last-child td { border-bottom: none; }
+.rates-table tr:hover td { background: var(--surface2); }
+
+.coin-tag {
+  background: var(--surface2); border: 1px solid var(--border2);
+  border-radius: 6px; padding: 4px 10px;
+  font-family: var(--font-head); font-size: 13px; font-weight: 700;
+  color: var(--green-light);
+}
+.td-muted { color: var(--text-muted); }
+.change-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 4px 10px; border-radius: 99px; font-size: 12px; font-weight: 700;
+}
+.change-badge.up   { background: var(--green-dim); color: var(--green-light); }
+.change-badge.down { background: rgba(239,68,68,.1); color: #f87171; }
+
+.rates-disclaimer { font-size: 11px; color: var(--text-dim); }

@@ -1,0 +1,13 @@
+{
+  "appId": "com.monexa.app",
+  "appName": "Monexa",
+  "webDir": "build",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#080e0b"
+  }
+}

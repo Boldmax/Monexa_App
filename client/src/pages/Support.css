@@ -1,0 +1,14 @@
+.support-page { max-width: 740px; display: flex; flex-direction: column; gap: 20px; }
+
+.support-tabs {
+  display: flex; gap: 6px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 6px;
+  width: fit-content;
+}
+
+.badge-blue   { background: rgba(59,130,246,0.1);  color: #60a5fa; border: 1px solid rgba(59,130,246,0.2); }
+.badge-gold   { background: var(--gold-dim);        color: var(--gold-light); border: 1px solid rgba(245,158,11,0.2); }
+.badge-green  { background: var(--green-dim);       color: var(--green-light); border: 1px solid rgba(74,222,128,0.2); }
+
+.support-info { padding: 16px 18px; }

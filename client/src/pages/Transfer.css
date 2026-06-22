@@ -1,0 +1,106 @@
+/* ── Saved banks list ── */
+.saved-banks-list {
+  display: flex; flex-direction: column; gap: 8px;
+}
+.saved-bank-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px; border-radius: var(--radius);
+  background: var(--surface2); border: 1px solid var(--border);
+  cursor: pointer; transition: all 0.18s; text-align: left; width: 100%;
+}
+.saved-bank-item:hover { border-color: var(--border2); background: var(--bg); }
+
+.saved-bank-avatar {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--green), #15803d);
+  color: #fff; font-family: var(--font-head); font-size: 15px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+  text-transform: uppercase;
+}
+.saved-bank-avatar.lg { width: 44px; height: 44px; font-size: 18px; }
+
+.saved-bank-info { flex: 1; }
+.saved-bank-name { font-size: 14px; font-weight: 600; color: var(--text); }
+.saved-bank-sub  { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+
+/* ── Bank search dropdown ── */
+.add-bank-form { display: flex; flex-direction: column; gap: 12px; }
+
+.bank-search-wrap { position: relative; }
+.bank-search-icon {
+  position: absolute; left: 12px; top: 50%;
+  transform: translateY(-50%); color: var(--text-dim); pointer-events: none;
+}
+
+.bank-dropdown {
+  background: var(--surface); border: 1px solid var(--border2);
+  border-radius: var(--radius-sm); overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.bank-dropdown-item {
+  display: block; width: 100%; text-align: left;
+  padding: 10px 14px; background: none; border: none;
+  color: var(--text-muted); font-size: 13px; cursor: pointer;
+  transition: all 0.15s; border-bottom: 1px solid var(--border);
+}
+.bank-dropdown-item:last-child { border-bottom: none; }
+.bank-dropdown-item:hover { background: var(--surface2); color: var(--text); }
+
+/* ── Selected bank banner (step 2) ── */
+.selected-bank-banner {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 16px;
+  background: var(--green-dim); border: 1px solid rgba(74,222,128,0.2);
+  border-radius: var(--radius-sm);
+}
+
+/* ── Delete beneficiary ── */
+.saved-bank-row {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: border-color 0.18s;
+}
+.saved-bank-row:hover { border-color: var(--border2); }
+
+.saved-bank-row .saved-bank-item {
+  flex: 1;
+  border: none;
+  border-radius: 0;
+}
+
+.delete-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  border-left: 1px solid var(--border);
+  color: var(--text-dim);
+  cursor: pointer;
+  transition: all 0.18s;
+}
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.08);
+  color: #f87171;
+  border-left-color: rgba(239, 68, 68, 0.2);
+}
+
+.delete-confirm {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(239, 68, 68, 0.06);
+  border-radius: var(--radius);
+}
+.delete-confirm p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.delete-confirm strong {
+  color: var(--text);
+}

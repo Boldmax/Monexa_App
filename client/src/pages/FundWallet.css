@@ -1,0 +1,71 @@
+.fundpage { max-width: 900px; display: flex; flex-direction: column; gap: 20px; }
+
+.fund-balance-strip {
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 18px 22px;
+}
+
+/* ── Quick amounts ── */
+.quick-amounts {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+}
+.quick-amount-btn {
+  padding: 10px 8px; border-radius: var(--radius-sm);
+  background: var(--surface2); border: 1px solid var(--border);
+  color: var(--text-muted); font-size: 13px; font-weight: 600;
+  cursor: pointer; transition: all 0.18s; font-family: var(--font-body);
+}
+.quick-amount-btn:hover  { color: var(--text); border-color: var(--border2); }
+.quick-amount-btn.active {
+  background: var(--green-dim); color: var(--green-light);
+  border-color: rgba(74,222,128,0.3);
+}
+
+/* ── Info row ── */
+.fund-info-row {
+  display: flex; gap: 16px; flex-wrap: wrap;
+}
+.fund-info-item {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 12px; color: var(--text-muted);
+}
+
+/* ── Processing ── */
+.processing-anim {
+  width: 72px; height: 72px;
+  background: var(--green-dim); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto;
+  border: 2px solid rgba(74,222,128,0.3);
+}
+
+.fund-steps {
+  display: flex; flex-direction: column; gap: 10px;
+  text-align: left; margin: 8px 0;
+}
+.fund-step-item {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; color: var(--text-muted);
+}
+.fund-step-num {
+  width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+  background: var(--green-dim); color: var(--green-light);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 800; border: 1px solid rgba(74,222,128,0.2);
+}
+
+/* ── Payment methods ── */
+.payment-methods { display: flex; flex-direction: column; gap: 12px; margin-bottom: 4px; }
+.payment-method-item { display: flex; align-items: center; gap: 12px; }
+.pm-icon  { font-size: 22px; flex-shrink: 0; }
+.pm-label { font-size: 13px; font-weight: 600; color: var(--text); }
+.pm-desc  { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
+
+/* ── Layout ── */
+.fund-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; }
+
+@media (max-width: 768px) {
+  .fund-layout { grid-template-columns: 1fr; }
+  .quick-amounts { grid-template-columns: repeat(2, 1fr); }
+}
