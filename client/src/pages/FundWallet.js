@@ -1,13 +1,13 @@
 import React, { useState, useEffect, useRef } from "react";
 import api from "../api";
-import { useAuth } from "../context/AuthContext";
+//import { useAuth } from "../context/AuthContext";
 import { CheckCircle, RefreshCw, ArrowRight, Wallet, Shield, Zap, Clock } from "lucide-react";
 import "./FundWallet.css";
 
 const QUICK_AMOUNTS = [1000, 2000, 5000, 10000, 20000, 50000];
 
 export default function FundWallet() {
-  const { user }              = useAuth();
+  //const { user }              = useAuth();
   const [wallet, setWallet]   = useState(null);
   const [amount, setAmount]   = useState("");
   const [loading, setLoading] = useState(false);
