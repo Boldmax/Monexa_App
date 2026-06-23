@@ -11,7 +11,7 @@ const isNative = Capacitor.isNativePlatform();
 
 const baseURL = isNative
   ? `http://${SERVER_IP}:${SERVER_PORT}`
-  : ""; // empty = uses CRA proxy (localhost:5000) in browser dev
+  : (process.env.REACT_APP_API_URL || ""); // empty = uses CRA proxy (localhost:5000) in browser dev
 
 const api = axios.create({ baseURL });
 
